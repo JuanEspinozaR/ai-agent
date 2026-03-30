@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: agent
+  ai:
+    openai:
+      # Prefer environment variable in production (e.g. OPENAI_API_KEY)
+      api-key:
+      chat:
+        options:
+          model: gpt-4o-mini
+          temperature: 0.7
+          max-tokens: 500
+server:
+  port: 3021
